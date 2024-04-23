@@ -26,6 +26,15 @@ upstream        https://github.com/CPNV-ES-MON1/Labo.git (push)
 ## Check status
 ```bash
 git status
+
+From https://github.com/CPNV-ES-MON1/Labo
+ * branch            main       -> FETCH_HEAD
+Updating 117f0c1..75d9e99
+Fast-forward
+ home.html | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+ create mode 100644 home.html
+
 ```
 ## Pull new content from upstream
 *main = default branch*
