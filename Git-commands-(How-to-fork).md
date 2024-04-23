@@ -2,17 +2,17 @@
 	- Add other remote source repository (upstream)
 - Pull from upstream
 - Push on origin (YFanha/Labo.git)
-# Cloning the repository
+# 1. Cloning the repository
 *fork of [CPNV-ES-MON1/LABO](https://github.com/CPNV-ES-MON1/Labo) made on github.com*
 ```bash
 git clone https://github.com/YFanha/Labo.git
 ```
-# Add a remote repository (teacher's)
+# 2. Add a remote repository (teacher's)
 *Default is origin*
 ```bash
 git remote add upstream https://github.com/CPNV-ES-MON1/Labo.git
 ```
-## List all currently remote connection
+## List all remotes connections in the local git
 ```bash
 git remote -v
 
@@ -41,15 +41,37 @@ Fast-forward
 *upstream = previously added remote source*
 ```bash
 git pull upstream main
+
+From https://github.com/CPNV-ES-MON1/Labo
+ * branch            main       -> FETCH_HEAD
+Updating 117f0c1..75d9e99
+Fast-forward
+ home.html | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+ create mode 100644 home.html
+
 ```
-# Push
+# 3. Push new content
+- Add new files for the commit
 ```bash
-// add files
 git add .
+```
+- Check status
+```bash
+git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
 
-// Commit 
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   help.html
+```
+- Commit the new changes
+```bash
 git commit -m "add html pages"
-
-// Push
+```
+- Publish the changes to the repository (default remote is origin)
+```bash
 git push
 ```
