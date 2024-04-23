@@ -1,7 +1,7 @@
-- Setup repository
-	- Add other remote source repository (upstream)
-- Pull from upstream
-- Push on origin (YFanha/Labo.git)
+> Setup repository
+>	- Add other remote source repository (upstream)
+>- Pull from upstream
+>- Push on origin (YFanha/Labo.git)
 # 1. Cloning the repository
 *fork of [CPNV-ES-MON1/LABO](https://github.com/CPNV-ES-MON1/Labo) made on github.com*
 ```bash
