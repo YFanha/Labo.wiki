@@ -1,4 +1,4 @@
-> Setup repository
+>- Setup repository
 >	- Add other remote source repository (upstream)
 >- Pull from upstream
 >- Push on origin (YFanha/Labo.git)
